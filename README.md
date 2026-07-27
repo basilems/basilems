@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Hi there 👋
 
 <!--
@@ -14,3 +15,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+=======
+![](https://komarev.com/ghpvc/?username=basilems&color=dc143c&color=orange)
+
+## Hello
+
+My name is Basile, I am a Data Engineer and programming enthusiast. I mostly host personal projects on Github.
+>>>>>>> ba4b7b9 (Initial commit: Add README)
