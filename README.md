@@ -1,5 +1,15 @@
+## Hello, I am Basile
+
+I am a Data Engineer based in Tokyo, Japan 🇯🇵. 
+I have extensive experience architecting and developing BI systems. I also enjoy to learn other languages and tools.
+
+On **Github**, you can find most of my personnal projects and competition/hackathon submissions.
+
 ![](https://komarev.com/ghpvc/?username=basilems&color=dc143c&color=orange)
 
-## Hello
+### Tech and tools
+`Python`,`SQL`,`Go`,`Javascript`
 
-My name is Basile, I am a Data Engineer and programming enthusiast. I mostly host personal projects on Github.
+`Azure`,`GCP`,`Spark`,`Dash(Plotly)`,`Snowflake`,`Power BI`
+
+And many more...
